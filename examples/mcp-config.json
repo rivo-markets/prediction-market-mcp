@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "rivo": {
+      "url": "https://api.rivo.markets/mcp/v2",
+      "headers": {
+        "Authorization": "Bearer rivo_live_YOUR_KEY"
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "name": "@rivo-markets/prediction-market-mcp",
+  "version": "1.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Configuration and verification examples for the RivoMarkets remote prediction market MCP server (Kalshi, Polymarket, Gemini, Hyperliquid).",
+  "homepage": "https://rivo.markets/prediction-market-mcp",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rivo-markets/prediction-market-mcp.git"
+  },
+  "license": "MIT",
+  "scripts": {
+    "verify": "bun run examples/verify-mcp.ts"
+  }
+}

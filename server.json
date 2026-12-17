@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "markets.rivo/rivo",
+  "title": "Rivo: Kalshi & Polymarket",
+  "description": "Real-time Kalshi, Polymarket, Gemini, and Hyperliquid whale trades, ranked traders, holdout backtests, and paper bots.",
+  "version": "1.1.0",
+  "websiteUrl": "https://rivo.markets/prediction-market-mcp",
+  "repository": {
+    "url": "https://github.com/rivo-markets/prediction-market-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.rivo.markets/mcp/v2",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional. Without it, tools/list, five preview tools, and sign_up work. Sign in with OAuth or send Bearer <your Rivo API key> (rivo_live_...) for all 19 tools.",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
